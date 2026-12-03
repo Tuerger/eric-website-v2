@@ -74,7 +74,8 @@
       "Painting 12": {"title": "Winter landscape", "description": ["Oil on paper", "A serene winter landscape", "\"after Peder Mørk Mønsted (1859–1941).\""]},
       "Painting 14": {"title": "Kitchen roll", "description": ["Oil on canvas", "An everyday object."]},
       "Painting 16": {"title": "Abstract Diptych", "description": ["Oil on paper", "Two abstract works combined", "in different color palettes and with different strokes."]},
-      "Painting 17": {"title": "Normadian coast", "description": ["Acrylic on canvas", "The rugged beauty of the Normadian coastline."]}
+      "Painting 17": {"title": "Normadian coast", "description": ["Acrylic on canvas", "The rugged beauty of the Normadian coastline."]},
+      "Painting 18": {"title": "Sea captains", "description": ["Charcoal on paper - ", "Two weathered faces shaped by a lifetime at sea.", "\"A study of character, experience, and maritime tradition.\""]}
     },
     "pictures": {
       "title": "Pictures",
@@ -173,7 +174,8 @@
       "Painting 12": {"title": "Winter landschap", "description": ["Olieverf op papier", "Een sereen winter landschap", "\"naar Peder Mørk Mønsted (1859–1941).\""]},
       "Painting 14": {"title": "Keukenrol", "description": ["Olieverf op canvas", "Een alledaags voorwerp."]},
       "Painting 16": {"title": "Abstract Tweeluik", "description": ["Olieverf op papier", "Twee abstracte werken samengevoegd", " in verschillende kleur paletten en met verschillende toets."]},
-      "Painting 17": {"title": "Normandische kust", "description": ["Acrylverf op canvas", "De ruige schoonheid van de Normandische kust."]}
+      "Painting 17": {"title": "Normandische kust", "description": ["Acrylverf op canvas", "De ruige schoonheid van de Normandische kust."]},
+      "Painting 18": {"title": "Zeelui", "description": ["Houtskool op papier - ", "Twee doorleefde gezichten gevormd door een leven op zee.", "\"Een studie van karakter, ervaring en maritieme traditie.\""]}
     },
     "pictures": {
       "title": "Analoge Fotografie",
